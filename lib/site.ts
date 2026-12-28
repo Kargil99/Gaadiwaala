@@ -1,9 +1,9 @@
 export const siteConfig = {
   name: "Gaadiwaala",
   tagline: "Vehicle Care at Your Doorstep – Anytime, Anywhere",
-  phoneDisplay: "+91 98765 43210",
-  phoneHref: "tel:+919876543210",
-  whatsappNumber: "919876543210",
+  phoneDisplay: "+91 88503 98336",
+  phoneHref: "tel:+918850398336",
+  whatsappNumber: "918850398336",
   email: "hello@gaadiwaala.in",
   emailHref: "mailto:hello@gaadiwaala.in",
   serviceAreas: "Pune & PCMC",

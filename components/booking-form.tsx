@@ -318,7 +318,7 @@ export function BookingForm() {
                 type="tel"
                 inputMode="numeric"
                 autoComplete="tel-national"
-                placeholder="98765 43210"
+                placeholder="88503 98336"
                 value={values.phone}
                 onChange={(event) =>
                   updateField('phone', event.target.value.replace(/[^\d\s+]/g, '').slice(0, 14))
