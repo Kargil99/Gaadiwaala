@@ -1,6 +1,6 @@
 # Gaadiwaala
 
-Gaadiwaala is a responsive vehicle-care website for doorstep car wash and bike repair services in Pune and PCMC.
+Gaadiwaala is a responsive vehicle-care website for doorstep car wash and bike repair services in Mira Road and nearby locations.
 
 ## Features
 

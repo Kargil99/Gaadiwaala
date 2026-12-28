@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     'car wash at home',
     'bike puncture repair',
     'Gaadiwaala',
-    'Pune car wash',
+    'Mira Road car wash',
   ],
   icons: {
     icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],

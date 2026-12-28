@@ -6,7 +6,7 @@ export const siteConfig = {
   whatsappNumber: "918850398336",
   email: "hello@gaadiwaala.in",
   emailHref: "mailto:hello@gaadiwaala.in",
-  serviceAreas: "Pune & PCMC",
+  serviceAreas: "Miraroad and nearer locations",
   hours: "7 days a week",
 } as const
 
